@@ -9,8 +9,7 @@ class TravelTime // 기본적으로 private
     private:
     int hour;
     int min;
-    public :
-    void setHour(int _hour)
+    public : void setHour(int _hour)
     {hour  = _hour ;}
     int getHour() const
     {return this -> hour ;}
