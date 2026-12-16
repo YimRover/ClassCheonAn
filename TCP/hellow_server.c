@@ -13,7 +13,7 @@ int main(int argc, const char * argv[])
     struct sockaddr_in server_addr; // 서버 세팅
     struct sockaddr_in client_addr; // 접속한 클라이언트
     socklen_t client_addr_size = 0ul;
-    const char msg[] = "OH... Hi... do you want a play? boy?";
+    const char msg[] = "Welcome my tiny server!!";
     if (argc != 2)
     {
         printf ("%s\\r\n", "./HELLOW_SERVER port num");

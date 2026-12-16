@@ -26,6 +26,9 @@ int main ()
     sock_addr.sin_addr.s_addr = INADDR_ANY;
     sock_addr.sin_port = htons (PORT);
 
+    //TIME WAIT : NOPE
+    int on = 1; // SO_REUSEADDR : ON  주소를 다시 바로 사용
+    setsockopt(server_fd, SOL_SOCKET, SO_REUSEADDR, reinterpret_cast<const char*>(&on), sizeof on);
     if(bind(server_fd, reinterpret_cast<const sockaddr*>(&sock_addr), sock_addr_size) == -1)
     {
         ::perror ("bind error");
