@@ -1,0 +1,4 @@
+Hello this is Python 
+Hello this is Android 
+안녕! 나는 보아뱀이야 
+안녕! 나는 AI야 
